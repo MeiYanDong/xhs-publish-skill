@@ -1,0 +1,7 @@
+interface:
+  display_name: "XHS Publish"
+  short_description: "小红书图文卡片、文案和发布填充流程"
+  default_prompt: "使用 $xhs，把这段内容整理成小红书图文笔记，生成卡片和文案，并填入创作平台但不点击发布。"
+
+policy:
+  allow_implicit_invocation: true
